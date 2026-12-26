@@ -1,0 +1,19 @@
+{
+  "local": [
+    { "repo": "heygen-com/hyperframes", "slug": "hyperframes", "category": "ai-video" },
+    { "repo": "thedestructorrrr/reelkit-studio", "slug": "reelkit-studio", "category": "ai-video" },
+    { "repo": "remotion-dev/remotion", "slug": "remotion", "category": "ai-video" },
+    { "repo": "Comfy-Org/ComfyUI_frontend", "slug": "comfyui-frontend", "category": "ai-video" },
+    { "repo": "openfilm/openfilm", "slug": "openfilm", "category": "ai-video" },
+    { "repo": "hypit-ai/hypit", "slug": "hypit", "category": "ai-video" }
+  ],
+  "vps": [
+    { "repo": "openclaw/openclaw", "slug": "openclaw", "category": "agents" },
+    { "repo": "NousResearch/hermes-agent", "slug": "hermes-agent", "category": "agents" },
+    { "repo": "anomalyco/opencode", "slug": "opencode", "category": "agents" },
+    { "repo": "browser-use/browser-use", "slug": "browser-use", "category": "agents" },
+    { "repo": "OpenMontageInc/OpenMontage", "slug": "openmontage", "category": "ai-video" },
+    { "repo": "mutonby/openshorts", "slug": "openshorts", "category": "ai-video" },
+    { "repo": "owersbrett/potato-skills", "slug": "potato-skills", "category": "skills" }
+  ]
+}
